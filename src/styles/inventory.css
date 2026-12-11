@@ -1,0 +1,37 @@
+.dispute-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+.claim-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.claim-card { border: 1px solid var(--line); background: var(--bg); padding: 15px 16px; }
+.claim-card header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.claim-card dl { display: grid; gap: 7px; margin: 0; }
+.claim-card dl > div { display: grid; grid-template-columns: 72px 1fr; gap: 8px; font-size: 13px; }
+.claim-card dt { color: var(--muted); }
+.claim-card dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.cut-line { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--line); }
+.cut-line h3 { margin-bottom: 4px; }
+.cut-counts { display: flex; gap: 10px; flex-wrap: wrap; }
+.count-chip { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border: 1px solid var(--line); background: var(--panel-strong); font-size: 14px; border-radius: 2px; }
+.count-chip.good strong { color: var(--good); }
+.count-chip.warn { color: var(--warn); }
+.excluded-list { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 6px; color: var(--muted); font-size: 13px; }
+.inventory-grid { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.lookup-form { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.lookup-result { margin-top: 14px; border: 1px solid var(--line); background: var(--bg); padding: 12px 14px; display: grid; gap: 8px; }
+.lookup-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; }
+.lookup-row > span { color: var(--muted); }
+.bench-box { margin-top: 14px; border: 1px solid var(--line); padding: 12px 14px; background: var(--bg); }
+.bench-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px; max-height: 260px; overflow: auto; font-variant-numeric: tabular-nums; }
+.bench-list li { display: grid; grid-template-columns: 28px 1fr auto auto; gap: 8px; align-items: center; font-size: 12px; padding: 3px 6px; }
+.bench-list li.hot { background: var(--accent-soft); outline: 1px solid var(--accent); }
+.bench-list code { font-family: var(--code); font-size: 11px; }
+.station-box { border: 1px solid var(--line); background: var(--bg); padding: 15px 16px; }
+.station-current { display: grid; gap: 8px; justify-items: start; }
+.station-current small { color: var(--muted); }
+.station-current strong { font-size: 19px; }
+.impact-reason { margin: 12px 0; font-size: 13px; }
+.order-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 10px; }
+.order-list li { border: 1px solid var(--line); padding: 10px 12px; display: grid; gap: 6px; justify-items: start; background: var(--panel); }
+.order-list li.delayed { border-left: 4px solid var(--warn); }
+.delay-tag { font-size: 12px; color: var(--warn); font-weight: 600; }
+.apricot-box { border: 1px dashed var(--line); padding: 13px 15px; display: grid; gap: 10px; justify-items: start; }
+.rejected-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; font-size: 12px; color: var(--good); }
+@media (max-width: 980px) { .inventory-grid { grid-template-columns: minmax(0, 1fr); } }

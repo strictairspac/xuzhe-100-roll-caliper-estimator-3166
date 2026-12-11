@@ -22,7 +22,9 @@
     "dev": "vite",
     "check": "vue-tsc --noEmit",
     "build": "npm run check && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:inventory": "node scripts/inventory-test.ts",
+    "bench:inventory": "node scripts/inventory-benchmark.ts"
   },
   "engines": {
     "node": "22.23.4"
